@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patchrank"
+version = "0.1.0"
+description = "Prioritize vulnerability patching with CVSS, EPSS, CISA KEV, and asset context."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "whatisproblem" }
+]
+keywords = ["security", "cve", "epss", "kev", "vulnerability-management", "patching"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: System Administrators",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/whatisproblem/patchrank"
+Repository = "https://github.com/whatisproblem/patchrank"
+Issues = "https://github.com/whatisproblem/patchrank/issues"
+
+[project.scripts]
+patchrank = "patchrank.cli:main"

@@ -1,0 +1,27 @@
+{
+  "matches": [
+    {
+      "vulnerability": {
+        "id": "CVE-2023-34362",
+        "severity": "Critical",
+        "fix": {
+          "versions": ["2023.0.1"]
+        },
+        "cvss": [
+          {
+            "metrics": {
+              "baseScore": 9.8
+            }
+          }
+        ]
+      },
+      "artifact": {
+        "name": "moveit-transfer",
+        "version": "2023.0.0"
+      }
+    }
+  ],
+  "descriptor": {
+    "name": "example-grype-report"
+  }
+}
