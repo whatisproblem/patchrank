@@ -83,7 +83,7 @@ def parse_grype(data: dict[str, Any], source: str) -> list[VulnerabilityFinding]
                 cve=cve,
                 package=str(artifact.get("name", "")),
                 installed_version=str(artifact.get("version", "")),
-                fixed_version=first_fixed_version(vulnerability.get("fix", {}).get("versions", "")),
+                fixed_version=first_fixed_version((vulnerability.get("fix") or {}).get("versions", "")),
                 severity=str(vulnerability.get("severity", "")),
                 cvss=extract_cvss(vulnerability),
                 source=source,
